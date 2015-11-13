@@ -1,0 +1,1 @@
+Copyright © 2007-2010 Michael J. I. Jackson
