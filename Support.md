@@ -5,7 +5,7 @@
         <p>Shadowbox supports the following browsers:</p>
 
         <ul id="browser-list">
-            <li><img src="assets/bullet-ie.gif">Internet Explorer</a> 6+</li>
+            <li><img src="http://i68.tinypic.com/alkumx.gif">Internet Explorer</a> 6+</li>
             <li><img src="assets/bullet-firefox.gif">Firefox</a> 1.5+</li>
             <li><img src="assets/bullet-safari.gif"> <a href="http://www.apple.com/safari/">Safari</a> 2+</li>
             <li><img src="assets/bullet-chrome.gif"> <a href="http://www.google.com/chrome">Chrome</a> 1</li>
