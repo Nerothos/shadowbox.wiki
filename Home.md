@@ -15,12 +15,6 @@ I just wanted to add the archived pages from the original website so the users c
 ***
 
 <div id="content">
-
-        <div id="download-callout">
-            <div style="height:42px;text-align:center;margin-bottom:18px"><a href="download.html"><img src="assets/button-download.png" alt="Download Shadowbox.js"></a></div>
-            <p><a href="#license">Commercial licenses</a> are available for developers that would like to use Shadowbox on a commercial website.</p>
-        </div>
-
         <p>Shadowbox is a web-based media viewer application that supports all of the web's <a href="Support#media">most popular</a> media publishing formats. Shadowbox is written entirely in JavaScript and CSS and is <a href="Options">highly customizable</a>. Using Shadowbox, website authors can showcase a wide assortment of media in <a href="Support#browsers">all major browsers</a> without navigating users away from the linking page.</p>
 
         <h2><a name="features">Features</a></h2>
