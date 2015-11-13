@@ -56,6 +56,6 @@ Shadowbox.init({
 &lt;/script&gt;
 </code></pre>
 
-        <p>If options are passed to <code>Shadowbox.init</code>, they will be applied as the default for all instances of Shadowbox on a page. However, options may also be used on a per-link basis as described on <a href="usage.html">the usage page</a>.</p>
+        <p>If options are passed to <code>Shadowbox.init</code>, they will be applied as the default for all instances of Shadowbox on a page. However, options may also be used on a per-link basis as described on <a href="Usage">the usage page</a>.</p>
 
     </div>
